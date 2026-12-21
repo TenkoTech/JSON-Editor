@@ -1,0 +1,84 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.viewer.json",
+  "tag": "v0.4.3",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8604,
+      "sha256": "480936ef0a051c9e3341d58091edaeb35a30b8ccb0889b841d8e165e3e4d440c"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 276,
+      "sha256": "6fc59cc321205aa058fa27827b7d6b19c44495b329fb2c7e98ef12efffb3c7f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2228,
+      "sha256": "3f4225ece40bee694bb042337898b6e68db076a67086c5d23a8150a53f8cdb6f"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2300,
+      "sha256": "c45f0f8d8074ba532817321c530d1e0a96fe98045472da529d3a55244bacbf2e"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 145,
+      "sha256": "48a3c133d6f87f4b8ebf72f1b6cd5850cbe18fb182fc849c2729cc1458923a7f"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 13061,
+      "sha256": "82cb771a931c62d5d5c75cb47570a68a9ba5639978a168821cc514080d8541e7"
+    },
+    {
+      "path": "sdk/src/ui.rs",
+      "bytes": 20664,
+      "sha256": "afe38733bcf0e2f0809557da20b96234859c9acae69c82656a87fa0e37f9a3a4"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 15114,
+      "sha256": "5bedeec4112e2f273dd76c3a28c3e3358f5d391c57907d965fa992e0d7ca0e27"
+    },
+    {
+      "path": "viewer.json",
+      "bytes": 1032,
+      "sha256": "c7ea17c503faac96630194bd9f47a6b2d784938a07feda6d2b0b90591cff5d52"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "c83746534124ddb6a9b4dfeeb4be0772a773e100fa7bf616d07a64484893cf81.json",
+      "bytes": 66050,
+      "sha256": "c83746534124ddb6a9b4dfeeb4be0772a773e100fa7bf616d07a64484893cf81"
+    },
+    {
+      "path": "tenko.viewer.json-0.4.3.tar.gz",
+      "bytes": 175874,
+      "sha256": "a145fa81567a526232e4bf133ffb34075ca38b364251b76a22b9cfc4904a94a6"
+    }
+  ]
+}

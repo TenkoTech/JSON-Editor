@@ -1,0 +1,14 @@
+package nucleus:public-widget@1.0.0;
+
+// Untrusted UI emits bounded widget-tree version 3 JSON. The host accepts only
+// its public data vocabulary and sends semantic events; it exposes no DOM.
+interface widget {
+  init: func(host-api-version: string) -> result<_, string>;
+  render: func(instance-id: string, props: string) -> result<string, string>;
+  on-event: func(instance-id: string, event-json: string) -> result<option<string>, string>;
+}
+
+world public-widget-world {
+  import nucleus:public-services/services@1.0.0;
+  export widget;
+}

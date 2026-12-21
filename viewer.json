@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "fields": [
+      {
+        "id": "start-view",
+        "type": "select",
+        "label": "Initial JSON view",
+        "description": "Applies to new previews. An open or restored view keeps its own choices.",
+        "default": "table",
+        "options": [
+          {
+            "value": "table",
+            "label": "Table when available"
+          },
+          {
+            "value": "explore",
+            "label": "Explore"
+          },
+          {
+            "value": "source",
+            "label": "Source"
+          }
+        ]
+      }
+    ]
+  },
+  "label": "JSON",
+  "icon": "braces",
+  "extensions": [
+    "json",
+    "ndjson"
+  ],
+  "description": "Browse JSON and NDJSON records, explore nested fields by JSON pointer and search original values.",
+  "guide": "Use **Table** to filter and sort records. **Explore** opens one level at a time. Choose a key or index to inspect its original value. **Up** and **Root** move back. **Source** shows the saved text, including precise numeric IDs."
+}

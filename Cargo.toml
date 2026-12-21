@@ -1,0 +1,16 @@
+[package]
+name = "tenko-viewer-json"
+version = "0.4.1"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tenko_plugin"
+crate-type = ["cdylib"]
+
+[dependencies]
+tenko-data-viewer = { path = "sdk" }
+serde = "1"
+serde_json = { version = "1", features = ["raw_value"] }
+
+[workspace]

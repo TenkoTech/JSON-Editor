@@ -1,0 +1,100 @@
+{
+  "id": "tenko.viewer.json",
+  "name": "JSON Viewer",
+  "version": "0.4.3",
+  "description": "Browse JSON and NDJSON records, explore nested fields by JSON pointer and search original values.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {
+    "publicServices": [
+      "folders.read"
+    ],
+    "requireAll": true,
+    "purpose": "Browse and read files in the folder you choose. Refresh the preview when the file changes.",
+    "folders": [
+      {
+        "id": "source",
+        "label": "Source folder",
+        "access": "read-only"
+      }
+    ]
+  },
+  "contributes": {
+    "widgets": [
+      {
+        "id": "viewer",
+        "label": "JSON Viewer",
+        "icon": "braces",
+        "menus": [
+          "canvas",
+          "panel"
+        ],
+        "size": {
+          "width": 720,
+          "height": 480
+        }
+      }
+    ],
+    "documentViewer": {
+      "widget": "viewer",
+      "format": "json",
+      "maxBytes": 1048576
+    },
+    "settings": {
+      "fields": [
+        {
+          "id": "start-view",
+          "type": "select",
+          "label": "Initial JSON view",
+          "description": "Applies to new previews. An open or restored view keeps its own choices.",
+          "default": "table",
+          "options": [
+            {
+              "value": "table",
+              "label": "Table when available"
+            },
+            {
+              "value": "explore",
+              "label": "Explore"
+            },
+            {
+              "value": "source",
+              "label": "Source"
+            }
+          ]
+        }
+      ]
+    },
+    "fileHandlers": [
+      {
+        "id": "view-0",
+        "label": "JSON Viewer",
+        "icon": "braces",
+        "widget": "viewer",
+        "match": {
+          "extensions": [
+            ".json",
+            ".ndjson"
+          ]
+        }
+      }
+    ],
+    "orchestration": {
+      "intent": "json-viewer",
+      "description": "Inspect JSON or newline-delimited records and follow nested keys or a JSON pointer.",
+      "keywords": [
+        "json",
+        "ndjson",
+        "json lines",
+        "json pointer",
+        "nested json",
+        "json keys"
+      ],
+      "domains": [
+        "documents",
+        "vault"
+      ]
+    }
+  }
+}

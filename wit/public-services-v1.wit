@@ -1,0 +1,13 @@
+package nucleus:public-services@1.0.0;
+
+// Public, capability-checked application services. Requests carry data only:
+// the native host derives the caller, package digest, vault and generation.
+// Every operation is allowlisted and has a closed JSON schema. Unknown
+// operations, missing grants and stale callers fail closed.
+interface services {
+  call: func(operation: string, request-json: string) -> result<string, string>;
+}
+
+world public-services-host {
+  import services;
+}
