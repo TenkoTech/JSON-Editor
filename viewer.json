@@ -1,4 +1,6 @@
 {
+  "activation": {"fileExtensions": [".json", ".ndjson"]},
+  "services": {"required": ["settings", "document"], "optional": ["undo", "history"]},
   "settings": {
     "fields": [
       {

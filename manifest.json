@@ -1,11 +1,27 @@
 {
   "id": "tenko.viewer.json",
   "name": "JSON Viewer",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Browse JSON and NDJSON records, explore nested fields by JSON pointer and search original values.",
   "runtime": "wasm",
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
+  "activation": {
+    "fileExtensions": [
+      ".json",
+      ".ndjson"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "undo",
+      "history"
+    ]
+  },
   "capabilities": {
     "publicServices": [
       "folders.read"
